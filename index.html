@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Qaisi Car Sales</title>
+    <link rel="icon" href="2.png" type="image/png"> <!-- Adding logo as browser icon -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            text-align: center;
+            font-size: 2rem;
+            color: #2a2a2a;
+        }
+
+        .car-info h2 {
+            text-align: center;
+            font-size: 1.5rem;
+            margin-top: 20px;
+            color: #444;
+        }
+
+        .price {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        .price span {
+            font-weight: bold;
+            color: #e91e63;
+        }
+
+        .car-specs {
+            font-weight: bold;
+            margin-top: 20px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .car-info ul {
+            margin-top: 10px;
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .car-info ul li {
+            font-size: 1rem;
+            margin: 5px 0;
+            color: #333;
+        }
+
+        .car-image {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            gap: 15px;
+            flex-wrap: wrap; /* Allow the images to wrap */
+        }
+
+        .car-image img {
+            width: 100%;
+            height: auto;
+            max-width: 350px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .contact {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .whatsapp-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #25D366;
+            color: white;
+            font-size: 1.2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+        }
+
+        .more-info {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 1.1rem;
+            color: #444;
+        }
+
+        .more-info a {
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        .more-info a:hover {
+            text-decoration: underline;
+        }
+
+        .intro {
+            margin-top: 30px;
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        .intro p {
+            margin-bottom: 15px;
+        }
+
+        /* Media Queries for Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .car-info h2 {
+                font-size: 1.2rem;
+            }
+
+            .price {
+                font-size: 1rem;
+            }
+
+            .car-specs {
+                font-size: 1rem;
+            }
+
+            .car-image {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .car-image img {
+                max-width: 90%; /* Make images responsive */
+                margin-bottom: 15px;
+            }
+
+            .whatsapp-button {
+                font-size: 1rem;
+                padding: 12px 24px;
+            }
+
+            .more-info p {
+                font-size: 1rem;
+            }
+        }
+
+        /* For larger tablets and desktops */
+        @media (max-width: 1024px) {
+            .car-image img {
+                max-width: 45%; /* Adjust image size on larger screens */
+            }
+        }
+    </style>
+
+    <!-- Google site verification tag for Google Search Console -->
+    <meta name="google-site-verification" content="zgKVsY39DjGiwZlhPSoqojIytiNY-0f131QdY7oHcA8" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Al-Qaisi Car Sales</h1>
+        </header>
+
+        <!-- Introduction about Electric Cars -->
+        <section class="intro">
+            <h2>What are Electric Cars?</h2>
+            <p>Electric cars are vehicles that are powered entirely by electricity instead of traditional fuel-powered engines. These cars rely on powerful electric batteries that can be charged through electric charging stations.</p>
+            <p>Electric cars come with numerous environmental and economic benefits that make them an excellent choice for the future. They contribute to reducing harmful emissions, which helps improve air quality and combat climate change. Additionally, they offer lower maintenance costs compared to traditional cars due to fewer moving parts.</p>
+            <p>One of the biggest advantages of electric cars is their high energy efficiency. Electric motors are more efficient in converting energy into motion compared to internal combustion engines, making them a more economical choice in the long term.</p>
+            <p>Furthermore, electric cars provide a quiet and smooth driving experience thanks to the absence of the noisy sounds typically associated with traditional fuel-powered engines.</p>
+        </section>
+
+        <section class="car-info">
+            <h2>BYD Dolphin 🐬</h2>
+            <p class="price">Price: <span>14,800 JD</span></p>
+            <p class="car-specs">Specifications:</p>
+            <ul>
+                <li>Fully electric</li>
+                <li>2023 - Special color</li>
+                <li>High-end specifications</li>
+                <li>360-degree cameras</li>
+                <li>Speedometer</li>
+                <li>Lane assist</li>
+                <li>Radar</li>
+                <li>Can travel up to 405 km per charge</li>
+                <li>Odometer: 36,000 km</li>
+                <li>Soh: 96%</li>
+            </ul>
+        </section>
+
+        <!-- Adding car images and aligning them properly -->
+        <section class="car-image">
+            <img src="Media (3).jpeg" alt="BYD Dolphin side view">
+            <img src="Media (2).jpeg" alt="BYD Dolphin front view">
+            <img src="Media.jpeg" alt="BYD Dolphin interior view">
+        </section>
+
+        <section class="contact">
+            <a href="https://wa.me/962785035388" class="whatsapp-button" target="_blank">Contact via WhatsApp</a>
+        </section>
+
+        <!-- Adding more info section -->
+        <section class="more-info">
+            <p>For more information and details, contact us at the following number:</p>
+            <p><a href="tel:+962785035388">0785035388</a></p>
+        </section>
+    </div>
+</body>
+</html>
